@@ -1,0 +1,913 @@
+{
+  "datum": "2026-12-17",
+  "fx": 1.0710078477859497,
+  "kandidaten": [],
+  "abgelehnt": [
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA Corporation - Common Stock",
+      "setup": "oversold_bounce",
+      "alle_setups": [
+        "oversold_bounce"
+      ],
+      "datum": "2026-12-16",
+      "einstieg": 123.28,
+      "stop": 101.83,
+      "ziel": 166.18,
+      "atr": 7.15,
+      "historie": {
+        "n": 2,
+        "gewinner": 1,
+        "trefferquote": 0.5,
+        "ziel": 1,
+        "stop": 1,
+        "zeit": 0,
+        "summe_eur": 2.82,
+        "schnitt_eur": 1.41,
+        "von": "2024-12-17",
+        "bis": "2026-12-16"
+      },
+      "rsi": 33.0,
+      "betrag_eur": 45.0,
+      "begrenzt_durch": "Max-Verlust",
+      "stop_pct": 0.17399415145759314,
+      "ziel_pct": 0.34798833262081097,
+      "verlust_am_stop_eur": 9.83,
+      "gewinn_am_ziel_eur": 13.66,
+      "gebuehren_eur": 2.0,
+      "gruende": [
+        "schon 1 offene Positionen (Limit 1)"
+      ]
+    },
+    {
+      "symbol": "MU",
+      "name": "Micron Technology, Inc. - Common Stock",
+      "setup": "breakout_20d",
+      "alle_setups": [
+        "breakout_20d"
+      ],
+      "datum": "2026-12-16",
+      "einstieg": 801.79,
+      "stop": 630.93,
+      "ziel": 1143.51,
+      "atr": 56.95,
+      "historie": {
+        "n": 14,
+        "gewinner": 9,
+        "trefferquote": 0.6428571428571429,
+        "ziel": 9,
+        "stop": 4,
+        "zeit": 1,
+        "summe_eur": 82.5,
+        "schnitt_eur": 5.89,
+        "von": "2024-12-17",
+        "bis": "2026-12-16"
+      },
+      "rsi": 55.8,
+      "betrag_eur": 37.0,
+      "begrenzt_durch": "Max-Verlust",
+      "stop_pct": 0.213098171228971,
+      "ziel_pct": 0.42619642467145236,
+      "verlust_am_stop_eur": 9.88,
+      "gewinn_am_ziel_eur": 13.77,
+      "gebuehren_eur": 2.0,
+      "gruende": [
+        "schon 1 offene Positionen (Limit 1)"
+      ]
+    },
+    {
+      "symbol": "AMD",
+      "name": "Advanced Micro Devices, Inc. - Common Stock",
+      "setup": "reclaim_ma20",
+      "alle_setups": [
+        "reclaim_ma20"
+      ],
+      "datum": "2026-12-16",
+      "einstieg": 454.45,
+      "stop": 364.22,
+      "ziel": 634.91,
+      "atr": 30.08,
+      "historie": {
+        "n": 9,
+        "gewinner": 4,
+        "trefferquote": 0.4444444444444444,
+        "ziel": 4,
+        "stop": 4,
+        "zeit": 1,
+        "summe_eur": 23.26,
+        "schnitt_eur": 2.58,
+        "von": "2024-12-17",
+        "bis": "2026-12-16"
+      },
+      "rsi": 49.7,
+      "betrag_eur": 40.0,
+      "begrenzt_durch": "Max-Verlust",
+      "stop_pct": 0.1985477165438509,
+      "ziel_pct": 0.3970953525043753,
+      "verlust_am_stop_eur": 9.94,
+      "gewinn_am_ziel_eur": 13.88,
+      "gebuehren_eur": 2.0,
+      "gruende": [
+        "schon 1 offene Positionen (Limit 1)"
+      ]
+    },
+    {
+      "symbol": "AVGO",
+      "name": "Broadcom Inc. - Common Stock",
+      "setup": "breakout_20d",
+      "alle_setups": [
+        "breakout_20d"
+      ],
+      "datum": "2026-12-16",
+      "einstieg": 360.68,
+      "stop": 308.27,
+      "ziel": 465.5,
+      "atr": 17.47,
+      "historie": {
+        "n": 10,
+        "gewinner": 4,
+        "trefferquote": 0.4,
+        "ziel": 3,
+        "stop": 6,
+        "zeit": 1,
+        "summe_eur": -9.55,
+        "schnitt_eur": -0.96,
+        "von": "2024-12-17",
+        "bis": "2026-12-16"
+      },
+      "rsi": 60.3,
+      "betrag_eur": 55.0,
+      "begrenzt_durch": "Max-Verlust",
+      "stop_pct": 0.14530884368430472,
+      "ziel_pct": 0.2906177482886956,
+      "verlust_am_stop_eur": 9.99,
+      "gewinn_am_ziel_eur": 13.98,
+      "gebuehren_eur": 2.0,
+      "gruende": [
+        "Historie: dieselbe Regel brachte bei AVGO im Schnitt -0,96 EUR pro Trade (10 Trades)"
+      ]
+    },
+    {
+      "symbol": "MSFT",
+      "name": "Microsoft Corporation - Common Stock",
+      "setup": "oversold_bounce",
+      "alle_setups": [
+        "oversold",
+        "oversold_bounce"
+      ],
+      "datum": "2026-12-16",
+      "einstieg": 422.29,
+      "stop": 379.48,
+      "ziel": 507.91,
+      "atr": 14.27,
+      "historie": {
+        "n": 6,
+        "gewinner": 3,
+        "trefferquote": 0.5,
+        "ziel": 3,
+        "stop": 3,
+        "zeit": 0,
+        "summe_eur": 4.96,
+        "schnitt_eur": 0.83,
+        "von": "2024-12-17",
+        "bis": "2026-12-16"
+      },
+      "rsi": 27.8,
+      "betrag_eur": 78.0,
+      "begrenzt_durch": "Max-Verlust",
+      "stop_pct": 0.10137584995778526,
+      "ziel_pct": 0.20275163921139794,
+      "verlust_am_stop_eur": 9.91,
+      "gewinn_am_ziel_eur": 13.81,
+      "gebuehren_eur": 2.0,
+      "gruende": [
+        "schon 1 offene Positionen (Limit 1)"
+      ]
+    },
+    {
+      "symbol": "SNDK",
+      "name": "Sandisk Corporation - Common Stock When-Issued",
+      "setup": "reclaim_ma20",
+      "alle_setups": [
+        "reclaim_ma20"
+      ],
+      "datum": "2026-12-16",
+      "einstieg": 92.01,
+      "stop": 63.78,
+      "ziel": 148.47,
+      "atr": 9.41,
+      "historie": {
+        "n": 5,
+        "gewinner": 4,
+        "trefferquote": 0.8,
+        "ziel": 4,
+        "stop": 1,
+        "zeit": 0,
+        "summe_eur": 44.36,
+        "schnitt_eur": 8.87,
+        "von": "2025-02-13",
+        "bis": "2026-12-16"
+      },
+      "rsi": 44.7,
+      "betrag_eur": 26.0,
+      "begrenzt_durch": "Max-Verlust",
+      "stop_pct": 0.3068144927812629,
+      "ziel_pct": 0.6136289159104091,
+      "verlust_am_stop_eur": 9.98,
+      "gewinn_am_ziel_eur": 13.95,
+      "gebuehren_eur": 2.0,
+      "gruende": [
+        "schon 1 offene Positionen (Limit 1)"
+      ]
+    },
+    {
+      "symbol": "CSCO",
+      "name": "Cisco Systems, Inc. - Common Stock",
+      "setup": "bull_flag",
+      "alle_setups": [
+        "bull_flag"
+      ],
+      "datum": "2026-12-16",
+      "einstieg": 120.15,
+      "stop": 105.44,
+      "ziel": 149.57,
+      "atr": 4.9,
+      "historie": {
+        "n": 4,
+        "gewinner": 2,
+        "trefferquote": 0.5,
+        "ziel": 2,
+        "stop": 1,
+        "zeit": 1,
+        "summe_eur": 7.96,
+        "schnitt_eur": 1.99,
+        "von": "2024-12-17",
+        "bis": "2026-12-16"
+      },
+      "rsi": 67.8,
+      "betrag_eur": 65.0,
+      "begrenzt_durch": "Max-Verlust",
+      "stop_pct": 0.12243030660894787,
+      "ziel_pct": 0.24486057511854764,
+      "verlust_am_stop_eur": 9.96,
+      "gewinn_am_ziel_eur": 13.92,
+      "gebuehren_eur": 2.0,
+      "gruende": [
+        "schon 1 offene Positionen (Limit 1)"
+      ]
+    },
+    {
+      "symbol": "CRWV",
+      "name": "CoreWeave, Inc. - Class A Common Stock",
+      "setup": "reclaim_ma20",
+      "alle_setups": [
+        "reclaim_ma20"
+      ],
+      "datum": "2026-12-16",
+      "einstieg": 47.16,
+      "stop": 33.79,
+      "ziel": 73.9,
+      "atr": 4.46,
+      "historie": {
+        "n": 11,
+        "gewinner": 2,
+        "trefferquote": 0.18181818181818182,
+        "ziel": 2,
+        "stop": 8,
+        "zeit": 1,
+        "summe_eur": -53.61,
+        "schnitt_eur": -4.87,
+        "von": "2025-03-28",
+        "bis": "2026-12-16"
+      },
+      "rsi": 48.8,
+      "betrag_eur": 28.0,
+      "begrenzt_durch": "Max-Verlust",
+      "stop_pct": 0.28350296629922034,
+      "ziel_pct": 0.5670059423050495,
+      "verlust_am_stop_eur": 9.94,
+      "gewinn_am_ziel_eur": 13.88,
+      "gebuehren_eur": 2.0,
+      "gruende": [
+        "Historie: dieselbe Regel brachte bei CRWV im Schnitt -4,87 EUR pro Trade (11 Trades)"
+      ]
+    },
+    {
+      "symbol": "JPM",
+      "name": "JP Morgan Chase & Co. Common Stock",
+      "setup": "oversold_bounce",
+      "alle_setups": [
+        "oversold",
+        "oversold_bounce"
+      ],
+      "datum": "2026-12-16",
+      "einstieg": 292.01,
+      "stop": 271.18,
+      "ziel": 333.67,
+      "atr": 6.95,
+      "historie": {
+        "n": 2,
+        "gewinner": 1,
+        "trefferquote": 0.5,
+        "ziel": 1,
+        "stop": 1,
+        "zeit": 0,
+        "summe_eur": 1.5,
+        "schnitt_eur": 0.75,
+        "von": "2024-12-17",
+        "bis": "2026-12-16"
+      },
+      "rsi": 25.9,
+      "betrag_eur": 100.0,
+      "begrenzt_durch": "Positionsgrenze",
+      "stop_pct": 0.07133320457865028,
+      "ziel_pct": 0.1426663088289762,
+      "verlust_am_stop_eur": 9.13,
+      "gewinn_am_ziel_eur": 12.27,
+      "gebuehren_eur": 2.0,
+      "gruende": [
+        "schon 1 offene Positionen (Limit 1)"
+      ]
+    },
+    {
+      "symbol": "PLTR",
+      "name": "Palantir Technologies Inc. - Class A Common Stock",
+      "setup": "bull_flag",
+      "alle_setups": [
+        "bull_flag"
+      ],
+      "datum": "2026-12-16",
+      "einstieg": 182.96,
+      "stop": 159.43,
+      "ziel": 230.02,
+      "atr": 7.84,
+      "historie": {
+        "n": 10,
+        "gewinner": 4,
+        "trefferquote": 0.4,
+        "ziel": 4,
+        "stop": 5,
+        "zeit": 1,
+        "summe_eur": -5.27,
+        "schnitt_eur": -0.53,
+        "von": "2024-12-17",
+        "bis": "2026-12-16"
+      },
+      "rsi": 55.7,
+      "betrag_eur": 62.0,
+      "begrenzt_durch": "Max-Verlust",
+      "stop_pct": 0.12860737784441587,
+      "ziel_pct": 0.2572146456013765,
+      "verlust_am_stop_eur": 9.97,
+      "gewinn_am_ziel_eur": 13.95,
+      "gebuehren_eur": 2.0,
+      "gruende": [
+        "Historie: dieselbe Regel brachte bei PLTR im Schnitt -0,53 EUR pro Trade (10 Trades)"
+      ]
+    },
+    {
+      "symbol": "NFLX",
+      "name": "Netflix, Inc. - Common Stock",
+      "setup": "reclaim_ma20",
+      "alle_setups": [
+        "reclaim_ma20"
+      ],
+      "datum": "2026-12-16",
+      "einstieg": 59.6,
+      "stop": 53.65,
+      "ziel": 71.5,
+      "atr": 1.98,
+      "historie": {
+        "n": 8,
+        "gewinner": 2,
+        "trefferquote": 0.25,
+        "ziel": 2,
+        "stop": 5,
+        "zeit": 1,
+        "summe_eur": -23.87,
+        "schnitt_eur": -2.98,
+        "von": "2024-12-17",
+        "bis": "2026-12-16"
+      },
+      "rsi": 45.2,
+      "betrag_eur": 80.0,
+      "begrenzt_durch": "Max-Verlust",
+      "stop_pct": 0.09983219171900891,
+      "ziel_pct": 0.19966446024400494,
+      "verlust_am_stop_eur": 9.99,
+      "gewinn_am_ziel_eur": 13.97,
+      "gebuehren_eur": 2.0,
+      "gruende": [
+        "Historie: dieselbe Regel brachte bei NFLX im Schnitt -2,98 EUR pro Trade (8 Trades)"
+      ]
+    },
+    {
+      "symbol": "GEV",
+      "name": "GE Vernova Inc. Common Stock",
+      "setup": "reclaim_ma20",
+      "alle_setups": [
+        "reclaim_ma20"
+      ],
+      "datum": "2026-12-16",
+      "einstieg": 767.07,
+      "stop": 645.4,
+      "ziel": 1010.41,
+      "atr": 40.56,
+      "historie": {
+        "n": 10,
+        "gewinner": 3,
+        "trefferquote": 0.3,
+        "ziel": 3,
+        "stop": 6,
+        "zeit": 1,
+        "summe_eur": -22.77,
+        "schnitt_eur": -2.28,
+        "von": "2024-12-17",
+        "bis": "2026-12-16"
+      },
+      "rsi": 50.1,
+      "betrag_eur": 50.0,
+      "begrenzt_durch": "Max-Verlust",
+      "stop_pct": 0.15861656193369103,
+      "ziel_pct": 0.3172330952224655,
+      "verlust_am_stop_eur": 9.93,
+      "gewinn_am_ziel_eur": 13.86,
+      "gebuehren_eur": 2.0,
+      "gruende": [
+        "Historie: dieselbe Regel brachte bei GEV im Schnitt -2,28 EUR pro Trade (10 Trades)"
+      ]
+    },
+    {
+      "symbol": "XOM",
+      "name": "ExxonMobil Holdings Corporation Common Stock",
+      "setup": "oversold_bounce",
+      "alle_setups": [
+        "oversold",
+        "oversold_bounce"
+      ],
+      "datum": "2026-12-16",
+      "einstieg": 146.9,
+      "stop": 136.68,
+      "ziel": 167.34,
+      "atr": 3.41,
+      "historie": {
+        "n": 1,
+        "gewinner": 1,
+        "trefferquote": 1.0,
+        "ziel": 0,
+        "stop": 0,
+        "zeit": 1,
+        "summe_eur": 2.18,
+        "schnitt_eur": 2.18,
+        "von": "2024-12-17",
+        "bis": "2026-12-16"
+      },
+      "rsi": 25.5,
+      "betrag_eur": 100.0,
+      "begrenzt_durch": "Positionsgrenze",
+      "stop_pct": 0.0695710981695892,
+      "ziel_pct": 0.13914232098552048,
+      "verlust_am_stop_eur": 8.96,
+      "gewinn_am_ziel_eur": 11.91,
+      "gebuehren_eur": 2.0,
+      "gruende": [
+        "schon 1 offene Positionen (Limit 1)"
+      ]
+    },
+    {
+      "symbol": "APP",
+      "name": "Applovin Corporation - Class A Common Stock",
+      "setup": "bull_flag",
+      "alle_setups": [
+        "bull_flag"
+      ],
+      "datum": "2026-12-16",
+      "einstieg": 448.21,
+      "stop": 367.59,
+      "ziel": 609.45,
+      "atr": 26.87,
+      "historie": {
+        "n": 5,
+        "gewinner": 3,
+        "trefferquote": 0.6,
+        "ziel": 2,
+        "stop": 2,
+        "zeit": 1,
+        "summe_eur": 11.95,
+        "schnitt_eur": 2.39,
+        "von": "2024-12-17",
+        "bis": "2026-12-16"
+      },
+      "rsi": 64.5,
+      "betrag_eur": 44.0,
+      "begrenzt_durch": "Max-Verlust",
+      "stop_pct": 0.1798710269562527,
+      "ziel_pct": 0.35974211110615595,
+      "verlust_am_stop_eur": 9.91,
+      "gewinn_am_ziel_eur": 13.83,
+      "gebuehren_eur": 2.0,
+      "gruende": [
+        "schon 1 offene Positionen (Limit 1)"
+      ]
+    },
+    {
+      "symbol": "WDC",
+      "name": "Western Digital Corporation - Common Stock",
+      "setup": "breakout_20d",
+      "alle_setups": [
+        "breakout_20d"
+      ],
+      "datum": "2026-12-16",
+      "einstieg": 347.8,
+      "stop": 279.11,
+      "ziel": 485.18,
+      "atr": 22.9,
+      "historie": {
+        "n": 13,
+        "gewinner": 10,
+        "trefferquote": 0.7692307692307693,
+        "ziel": 10,
+        "stop": 3,
+        "zeit": 0,
+        "summe_eur": 106.11,
+        "schnitt_eur": 8.16,
+        "von": "2024-12-17",
+        "bis": "2026-12-16"
+      },
+      "rsi": 58.2,
+      "betrag_eur": 40.0,
+      "begrenzt_durch": "Max-Verlust",
+      "stop_pct": 0.19749853422610555,
+      "ziel_pct": 0.3949971737457565,
+      "verlust_am_stop_eur": 9.9,
+      "gewinn_am_ziel_eur": 13.8,
+      "gebuehren_eur": 2.0,
+      "gruende": [
+        "schon 1 offene Positionen (Limit 1)"
+      ]
+    },
+    {
+      "symbol": "BAC",
+      "name": "Bank of America Corporation Common Stock",
+      "setup": "oversold_bounce",
+      "alle_setups": [
+        "oversold",
+        "oversold_bounce"
+      ],
+      "datum": "2026-12-16",
+      "einstieg": 44.78,
+      "stop": 41.67,
+      "ziel": 51.0,
+      "atr": 1.03,
+      "historie": {
+        "n": 7,
+        "gewinner": 2,
+        "trefferquote": 0.2857142857142857,
+        "ziel": 1,
+        "stop": 5,
+        "zeit": 1,
+        "summe_eur": -24.62,
+        "schnitt_eur": -3.52,
+        "von": "2024-12-17",
+        "bis": "2026-12-16"
+      },
+      "rsi": 28.2,
+      "betrag_eur": 100.0,
+      "begrenzt_durch": "Positionsgrenze",
+      "stop_pct": 0.06945062224375759,
+      "ziel_pct": 0.13890132626753926,
+      "verlust_am_stop_eur": 8.95,
+      "gewinn_am_ziel_eur": 11.89,
+      "gebuehren_eur": 2.0,
+      "gruende": [
+        "Historie: dieselbe Regel brachte bei BAC im Schnitt -3,52 EUR pro Trade (7 Trades)"
+      ]
+    },
+    {
+      "symbol": "IBM",
+      "name": "International Business Machines Corporation Common Stock",
+      "setup": "bull_flag",
+      "alle_setups": [
+        "bull_flag"
+      ],
+      "datum": "2026-12-16",
+      "einstieg": 267.77,
+      "stop": 236.19,
+      "ziel": 330.93,
+      "atr": 10.53,
+      "historie": {
+        "n": 7,
+        "gewinner": 2,
+        "trefferquote": 0.2857142857142857,
+        "ziel": 1,
+        "stop": 4,
+        "zeit": 2,
+        "summe_eur": -34.51,
+        "schnitt_eur": -4.93,
+        "von": "2024-12-17",
+        "bis": "2026-12-16"
+      },
+      "rsi": 56.8,
+      "betrag_eur": 67.0,
+      "begrenzt_durch": "Max-Verlust",
+      "stop_pct": 0.11793699932541528,
+      "ziel_pct": 0.2358741217377549,
+      "verlust_am_stop_eur": 9.9,
+      "gewinn_am_ziel_eur": 13.8,
+      "gebuehren_eur": 2.0,
+      "gruende": [
+        "Historie: dieselbe Regel brachte bei IBM im Schnitt -4,93 EUR pro Trade (7 Trades)"
+      ]
+    },
+    {
+      "symbol": "STX",
+      "name": "Seagate Technology Holdings PLC - Ordinary Shares (Ireland)",
+      "setup": "reclaim_ma20",
+      "alle_setups": [
+        "reclaim_ma20"
+      ],
+      "datum": "2026-12-16",
+      "einstieg": 567.56,
+      "stop": 447.91,
+      "ziel": 806.86,
+      "atr": 39.88,
+      "historie": {
+        "n": 7,
+        "gewinner": 5,
+        "trefferquote": 0.7142857142857143,
+        "ziel": 5,
+        "stop": 1,
+        "zeit": 1,
+        "summe_eur": 50.14,
+        "schnitt_eur": 7.16,
+        "von": "2024-12-17",
+        "bis": "2026-12-16"
+      },
+      "rsi": 53.1,
+      "betrag_eur": 37.0,
+      "begrenzt_durch": "Max-Verlust",
+      "stop_pct": 0.21081471223003398,
+      "ziel_pct": 0.42162943736481606,
+      "verlust_am_stop_eur": 9.8,
+      "gewinn_am_ziel_eur": 13.6,
+      "gebuehren_eur": 2.0,
+      "gruende": [
+        "schon 1 offene Positionen (Limit 1)"
+      ]
+    },
+    {
+      "symbol": "UBER",
+      "name": "Uber Technologies, Inc. Common Stock",
+      "setup": "oversold_bounce",
+      "alle_setups": [
+        "oversold",
+        "oversold_bounce"
+      ],
+      "datum": "2026-12-16",
+      "einstieg": 58.3,
+      "stop": 52.52,
+      "ziel": 69.86,
+      "atr": 1.93,
+      "historie": {
+        "n": 2,
+        "gewinner": 0,
+        "trefferquote": 0.0,
+        "ziel": 0,
+        "stop": 1,
+        "zeit": 1,
+        "summe_eur": -14.45,
+        "schnitt_eur": -7.22,
+        "von": "2024-12-17",
+        "bis": "2026-12-16"
+      },
+      "rsi": 26.6,
+      "betrag_eur": 80.0,
+      "begrenzt_durch": "Max-Verlust",
+      "stop_pct": 0.09914235527787578,
+      "ziel_pct": 0.19828474981507224,
+      "verlust_am_stop_eur": 9.93,
+      "gewinn_am_ziel_eur": 13.86,
+      "gebuehren_eur": 2.0,
+      "gruende": [
+        "schon 1 offene Positionen (Limit 1)"
+      ]
+    },
+    {
+      "symbol": "BE",
+      "name": "Bloom Energy Corporation Class A Common Stock",
+      "setup": "reclaim_ma20",
+      "alle_setups": [
+        "reclaim_ma20"
+      ],
+      "datum": "2026-12-16",
+      "einstieg": 192.02,
+      "stop": 140.96,
+      "ziel": 294.14,
+      "atr": 17.02,
+      "historie": {
+        "n": 7,
+        "gewinner": 3,
+        "trefferquote": 0.42857142857142855,
+        "ziel": 3,
+        "stop": 3,
+        "zeit": 1,
+        "summe_eur": 13.12,
+        "schnitt_eur": 1.87,
+        "von": "2024-12-17",
+        "bis": "2026-12-16"
+      },
+      "rsi": 49.8,
+      "betrag_eur": 30.0,
+      "begrenzt_durch": "Max-Verlust",
+      "stop_pct": 0.26590981739595676,
+      "ziel_pct": 0.5318195680416661,
+      "verlust_am_stop_eur": 9.98,
+      "gewinn_am_ziel_eur": 13.95,
+      "gebuehren_eur": 2.0,
+      "gruende": [
+        "schon 1 offene Positionen (Limit 1)"
+      ]
+    },
+    {
+      "symbol": "SKHY",
+      "name": "SK hynix Inc. - American Depositary Shares",
+      "setup": "reclaim_ma20",
+      "alle_setups": [
+        "reclaim_ma20"
+      ],
+      "datum": "2026-12-16",
+      "einstieg": 128.35,
+      "stop": 102.7,
+      "ziel": 179.65,
+      "atr": 8.55,
+      "historie": {
+        "n": 1,
+        "gewinner": 0,
+        "trefferquote": 0.0,
+        "ziel": 0,
+        "stop": 1,
+        "zeit": 0,
+        "summe_eur": -11.13,
+        "schnitt_eur": -11.13,
+        "von": "2026-07-10",
+        "bis": "2026-12-16"
+      },
+      "rsi": 49.3,
+      "betrag_eur": 40.0,
+      "begrenzt_durch": "Max-Verlust",
+      "stop_pct": 0.1998442141313856,
+      "ziel_pct": 0.3996882856017194,
+      "verlust_am_stop_eur": 9.99,
+      "gewinn_am_ziel_eur": 13.99,
+      "gebuehren_eur": 2.0,
+      "gruende": [
+        "schon 1 offene Positionen (Limit 1)"
+      ]
+    },
+    {
+      "symbol": "CRWD",
+      "name": "CrowdStrike Holdings, Inc. - Class A Common Stock",
+      "setup": "bull_flag",
+      "alle_setups": [
+        "bull_flag"
+      ],
+      "datum": "2026-12-16",
+      "einstieg": 235.13,
+      "stop": 185.62,
+      "ziel": 334.15,
+      "atr": 16.5,
+      "historie": {
+        "n": 7,
+        "gewinner": 4,
+        "trefferquote": 0.5714285714285714,
+        "ziel": 3,
+        "stop": 2,
+        "zeit": 2,
+        "summe_eur": 21.82,
+        "schnitt_eur": 3.12,
+        "von": "2024-12-17",
+        "bis": "2026-12-16"
+      },
+      "rsi": 49.1,
+      "betrag_eur": 37.0,
+      "begrenzt_durch": "Max-Verlust",
+      "stop_pct": 0.2105643850408969,
+      "ziel_pct": 0.42112870778248185,
+      "verlust_am_stop_eur": 9.79,
+      "gewinn_am_ziel_eur": 13.58,
+      "gebuehren_eur": 2.0,
+      "gruende": [
+        "schon 1 offene Positionen (Limit 1)"
+      ]
+    },
+    {
+      "symbol": "ASML",
+      "name": "ASML Holding N.V. - New York Registry Shares",
+      "setup": "reclaim_ma20",
+      "alle_setups": [
+        "reclaim_ma20"
+      ],
+      "datum": "2026-12-16",
+      "einstieg": 1329.46,
+      "stop": 1183.93,
+      "ziel": 1620.52,
+      "atr": 48.51,
+      "historie": {
+        "n": 9,
+        "gewinner": 5,
+        "trefferquote": 0.5555555555555556,
+        "ziel": 4,
+        "stop": 2,
+        "zeit": 3,
+        "summe_eur": 31.91,
+        "schnitt_eur": 3.55,
+        "von": "2024-12-17",
+        "bis": "2026-12-16"
+      },
+      "rsi": 46.4,
+      "betrag_eur": 73.0,
+      "begrenzt_durch": "Max-Verlust",
+      "stop_pct": 0.10946547110367735,
+      "ziel_pct": 0.21893103035404854,
+      "verlust_am_stop_eur": 9.99,
+      "gewinn_am_ziel_eur": 13.98,
+      "gebuehren_eur": 2.0,
+      "gruende": [
+        "schon 1 offene Positionen (Limit 1)"
+      ]
+    },
+    {
+      "symbol": "LITE",
+      "name": "Lumentum Holdings Inc. - Common Stock",
+      "setup": "breakout_20d",
+      "alle_setups": [
+        "breakout_20d"
+      ],
+      "datum": "2026-12-16",
+      "einstieg": 630.44,
+      "stop": 506.22,
+      "ziel": 878.88,
+      "atr": 41.41,
+      "historie": {
+        "n": 12,
+        "gewinner": 9,
+        "trefferquote": 0.75,
+        "ziel": 8,
+        "stop": 2,
+        "zeit": 2,
+        "summe_eur": 90.79,
+        "schnitt_eur": 7.57,
+        "von": "2024-12-17",
+        "bis": "2026-12-16"
+      },
+      "rsi": 54.0,
+      "betrag_eur": 40.0,
+      "begrenzt_durch": "Max-Verlust",
+      "stop_pct": 0.19703699314821216,
+      "ziel_pct": 0.3940739746787943,
+      "verlust_am_stop_eur": 9.88,
+      "gewinn_am_ziel_eur": 13.76,
+      "gebuehren_eur": 2.0,
+      "gruende": [
+        "schon 1 offene Positionen (Limit 1)"
+      ]
+    },
+    {
+      "symbol": "CVX",
+      "name": "Chevron Corporation Common Stock",
+      "setup": "oversold_bounce",
+      "alle_setups": [
+        "oversold",
+        "oversold_bounce"
+      ],
+      "datum": "2026-12-16",
+      "einstieg": 192.81,
+      "stop": 179.91,
+      "ziel": 218.61,
+      "atr": 4.3,
+      "historie": {
+        "n": 2,
+        "gewinner": 1,
+        "trefferquote": 0.5,
+        "ziel": 1,
+        "stop": 0,
+        "zeit": 1,
+        "summe_eur": 12.69,
+        "schnitt_eur": 6.34,
+        "von": "2024-12-17",
+        "bis": "2026-12-16"
+      },
+      "rsi": 27.1,
+      "betrag_eur": 100.0,
+      "begrenzt_durch": "Positionsgrenze",
+      "stop_pct": 0.06690523168889893,
+      "ziel_pct": 0.13381050136451458,
+      "verlust_am_stop_eur": 8.69,
+      "gewinn_am_ziel_eur": 11.38,
+      "gebuehren_eur": 2.0,
+      "gruende": [
+        "schon 1 offene Positionen (Limit 1)"
+      ]
+    }
+  ]
+}
