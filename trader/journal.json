@@ -57,11 +57,11 @@
         "fx": 1.0972
       },
       "zuletzt": {
-        "datum": "2026-12-30",
-        "kurs_usd": 213.74,
-        "tage": 26
+        "datum": "2026-12-31",
+        "kurs_usd": 211.2,
+        "tage": 27
       },
-      "wert_eur_jetzt": 94.18
+      "wert_eur_jetzt": 93.34
     }
   ]
 }
